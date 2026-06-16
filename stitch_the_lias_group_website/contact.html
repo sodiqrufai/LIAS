@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | The Lias Group</title>
+<meta content="Get a free consultation for your small business bookkeeping needs. Contact The Lias Group today." name="description"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#dee0ff",
+                    "surface-variant": "#e0e3e5",
+                    "outline-variant": "#c7c5ce",
+                    "on-primary-fixed-variant": "#404564",
+                    "error": "#ba1a1a",
+                    "primary-container": "#141936",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "background": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "tertiary-fixed": "#d3e4fe",
+                    "surface-container": "#eceef0",
+                    "secondary-fixed": "#ffe08f",
+                    "primary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#fed977",
+                    "on-surface": "#191c1e",
+                    "surface-container-high": "#e6e8ea",
+                    "surface": "#f7f9fb",
+                    "secondary": "#755b00",
+                    "inverse-primary": "#c0c4ea",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary-fixed": "#141936",
+                    "on-tertiary-container": "#75859d",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#7d82a5",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed-variant": "#584400",
+                    "surface-tint": "#585c7d",
+                    "secondary-fixed-dim": "#e6c364",
+                    "outline": "#77767e",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary": "#000000",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "on-surface-variant": "#46464d",
+                    "primary-fixed-dim": "#c0c4ea",
+                    "on-secondary-container": "#785d00",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-container": "#0b1c30"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "section-padding-mobile": "64px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "section-padding-desktop": "120px"
+            },
+            "fontFamily": {
+                    "headline-xl-mobile": ["Playfair Display"],
+                    "headline-xl": ["Playfair Display"],
+                    "label-md": ["Open Sans"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Open Sans"],
+                    "body-md": ["Open Sans"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-border {
+            border: 0;
+            border-bottom: 1px solid #c7c5ce;
+        }
+        .form-input-border:focus {
+            border-bottom-color: #ffe08f;
+            ring: 0;
+            box-shadow: none;
+            outline: none;
+        }
+        .transition-soft {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gold-border-accent {
+            border-top: 2px solid #ffe08f;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-primary-container">
+<nav class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="menu">menu</span>
+<span class="font-headline-md text-headline-md text-secondary-fixed tracking-tighter">LG</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-primary-container opacity-80 hover:text-secondary-fixed transition-colors duration-300 font-label-md text-label-md" href="home.html">Home</a>
+<a class="text-on-primary-container opacity-80 hover:text-secondary-fixed transition-colors duration-300 font-label-md text-label-md" href="about.html">About</a>
+<a class="text-secondary-fixed font-bold border-b-2 border-secondary-fixed font-label-md text-label-md" href="contact.html">Contact</a>
+<a href="contact.html"></div>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-2 rounded-lg font-bold hover:scale-95 duration-200 transition-transform">
+                Contact
+            </button></a>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero / Header Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-bright overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary max-w-2xl">
+                        Let’s Refine Your Financial Clarity.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        The Lias Group provides precision-led bookkeeping and advisory services for businesses that demand excellence. Reach out to start your transition to accurate, reliable financial data.
+                    </p>
+</div>
+<div class="relative h-64 md:h-96 w-full rounded-xl overflow-hidden shadow-sm">
+<img alt="Modern corporate office desk" class="w-full h-full object-cover" data-alt="A clean and professional high-end corporate office desk setup with a minimalist aesthetic. The lighting is bright and natural, coming from a large window. In the center is a high-end laptop, a sleek gold pen, and a high-quality leather-bound notebook. The global color palette focuses on whites, soft grays, and subtle gold accents to represent The Lias Group's premium financial expertise. The atmosphere is quiet, focused, and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaumJ_E0xGWVfHmUwE80qllDBvs2PAcDi9BEqKIOKSJfMZilh8a_UOwL_zOB6Iduyv0OmgYmtHRc1CUrFYhiAwOV18YwmhBaeovdb2SBiLUDIK9p2rQNw7v2bqDTiHtHW0eoNLdKhJ8czqCZm4U6px2qAYV4JEqHLT5EJ9zYrP5td2nFsUOpn9XYswbq30UCExDXuZLzImnltwWaXmLqv4glNMEZOSdWILUGgOPBEoJOy1iAl4LCT4V-rUNhsCrn__7Rx98F971ixd"/>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-white">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
+<!-- Contact Form Column -->
+<div class="lg:col-span-7">
+<div class="space-y-4 mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary">Get In Touch</h2>
+<div class="h-1 w-12 bg-secondary-fixed"></div>
+</div>
+<form class="space-y-10" id="contactForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative group">
+<label class="block font-label-md text-label-md text-outline uppercase mb-2">Full Name</label>
+<input class="w-full bg-transparent form-input-border py-2 px-0 font-body-md text-on-surface placeholder:text-outline-variant focus:border-secondary-fixed transition-soft" placeholder="John Doe" required="" type="text"/>
+</div>
+<div class="relative group">
+<label class="block font-label-md text-label-md text-outline uppercase mb-2">Email Address</label>
+<input class="w-full bg-transparent form-input-border py-2 px-0 font-body-md text-on-surface placeholder:text-outline-variant focus:border-secondary-fixed transition-soft" placeholder="john@company.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative group">
+<label class="block font-label-md text-label-md text-outline uppercase mb-2">Phone Number</label>
+<input class="w-full bg-transparent form-input-border py-2 px-0 font-body-md text-on-surface placeholder:text-outline-variant focus:border-secondary-fixed transition-soft" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="relative group">
+<label class="block font-label-md text-label-md text-outline uppercase mb-2">Service Interest</label>
+<select class="w-full bg-transparent form-input-border py-2 px-0 font-body-md text-on-surface focus:border-secondary-fixed transition-soft appearance-none">
+<option>Full Cycle Bookkeeping</option>
+<option>Financial Consultation</option>
+<option>Tax Preparation Advisory</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div class="relative group">
+<label class="block font-label-md text-label-md text-outline uppercase mb-2">Your Message</label>
+<textarea class="w-full bg-transparent form-input-border py-2 px-0 font-body-md text-on-surface placeholder:text-outline-variant focus:border-secondary-fixed transition-soft resize-none" placeholder="How can we assist your business today?" required="" rows="4"></textarea>
+</div>
+<div class="pt-6">
+<button class="group flex items-center gap-3 bg-secondary-container text-on-secondary-container px-10 py-4 font-bold text-label-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300" type="submit">
+                                    SUBMIT REQUEST
+                                    <span class="material-symbols-outlined text-base group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Contact Details Column -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-lowest p-8 md:p-12 gold-border-accent shadow-sm space-y-12 h-full">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6">Contact Information</h3>
+<p class="text-on-surface-variant font-body-md mb-8">
+                                    Prefer a direct line of communication? Our partners are available for scheduled calls and office visits.
+                                </p>
+</div>
+<div class="space-y-8">
+<!-- Info Item -->
+<div class="flex items-start gap-5">
+<div class="p-3 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-secondary" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-1">Email Us</p>
+<a class="font-body-lg text-body-lg text-primary hover:text-secondary transition-colors" href="mailto:concierge@liasgroup.com">concierge@liasgroup.com</a>
+</div>
+</div>
+<!-- Info Item -->
+<div class="flex items-start gap-5">
+<div class="p-3 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-secondary" data-icon="call">call</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-1">Call Us</p>
+<a class="font-body-lg text-body-lg text-primary hover:text-secondary transition-colors" href="tel:+15551234567">+1 (555) 123-4567</a>
+</div>
+</div>
+<!-- Info Item -->
+<div class="flex items-start gap-5">
+<div class="p-3 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-1">Office</p>
+<p class="font-body-lg text-body-lg text-primary">1200 Financial District, Suite 400<br/>New York, NY 10005</p>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant">
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-4">Hours of Operation</p>
+<div class="flex justify-between text-body-md py-1">
+<span class="text-on-surface-variant">Monday - Friday</span>
+<span class="font-bold text-primary">9:00 AM - 6:00 PM</span>
+</div>
+<div class="flex justify-between text-body-md py-1">
+<span class="text-on-surface-variant">Saturday - Sunday</span>
+<span class="font-bold text-primary text-opacity-40 text-secondary">By Appointment</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section / Map Placeholder -->
+<section class="h-[400px] w-full grayscale opacity-80 hover:grayscale-0 transition-all duration-700 relative group">
+<div class="absolute inset-0 bg-primary-container mix-blend-color opacity-20"></div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none z-10">
+<div class="bg-white px-8 py-4 shadow-xl border-t-4 border-secondary-fixed flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md text-label-md text-primary uppercase">Visit Our Headquarters</span>
+</div>
+</div>
+<img alt="New York City Map" class="w-full h-full object-cover" data-alt="A sophisticated, high-altitude aerial view of Manhattan's financial district in New York City. The image is stylized with a professional, low-contrast, and slightly desaturated color palette emphasizing architecture and grid patterns. The lighting is early morning, casting soft, long shadows across the skyscrapers. The mood is ambitious and prestigious, perfectly representing The Lias Group's urban corporate presence." data-location="New York City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVx4SXMmDaQtwBEKM5Q_5JeHiBTOd86ESTOElR4kBFIBpWzDvddkLpTZOX91TwGwGvGmAZA0RMkqdhs7KRg2O_imnjiw7mDXcnP0jxwrGOHHZrGDEYGveN0Z0W3Ye9EP7k0hB_yDEDLCW95-9Jkl4weS1YdajD8JP7vX6B1-ELPCN8zZmb_znPHpUb9_C6hj_D26rEo15DPhDS_yjk9lzD751GH__CZqMLMYF5oWvojPPM7RD6LVyfTM25UzbrNV1M2dOxhoxGmHIi"/>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container text-on-primary-container">
+<div class="flex flex-col items-center text-center px-gutter max-w-container-max mx-auto gap-8 py-section-padding-mobile md:py-section-padding-desktop">
+<div class="space-y-4">
+<span class="font-headline-sm text-headline-sm text-secondary-fixed">The Lias Group</span>
+<p class="font-body-md text-body-md max-w-md opacity-60">Providing accurate, high-trust bookkeeping services to elevate your small business potential.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-body-md text-on-primary-container opacity-60 hover:text-secondary-fixed transition-opacity" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-primary-container opacity-60 hover:text-secondary-fixed transition-opacity" href="#">About</a>
+<a class="font-body-md text-body-md text-secondary-fixed transition-opacity" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-primary-container opacity-60 hover:text-secondary-fixed transition-opacity" href="#">Privacy Policy</a>
+</nav>
+<div class="pt-8 border-t border-on-primary-container border-opacity-10 w-full">
+<p class="font-body-md text-body-md opacity-60 text-secondary-fixed">© 2024 The Lias Group. Where Accuracy Meets Trust.</p>
+</div>
+</div>
+</footer>
+<!-- Simple Interactivity -->
+<script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalContent = btn.innerHTML;
+            
+            // Visual feedback
+            btn.innerHTML = 'SENDING...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = 'MESSAGE SENT';
+                btn.classList.replace('bg-secondary-container', 'bg-green-600');
+                btn.classList.add('text-white');
+                this.reset();
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.classList.replace('bg-green-600', 'bg-secondary-container');
+                    btn.classList.remove('text-white');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Sticky Header Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.replace('py-4', 'py-2');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.replace('py-2', 'py-4');
+            }
+        });
+    </script>
+</body></html>
